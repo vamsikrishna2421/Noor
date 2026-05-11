@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOOR HOLDINGS - REVIEW</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET & BASE ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #10201c;
+  --ink2: #344540;
+  --ink3: #71817b;
+  --paper: #f7f8f4;
+  --paper2: #eef3ed;
+  --paper3: #e3ebe4;
+  --surface: #ffffff;
+  --surface-soft: #fbfcf8;
+  --accent: #0f766e;
+  --accent2: #2dd4bf;
+  --accent-dark: #0b5d56;
+  --green: #16803c;
+  --green-light: #e9f8ee;
+  --red: #dc2626;
+  --red-light: #fff1f1;
+  --amber: #b7791f;
+  --amber-light: #fff7df;
+  --blue: #2563eb;
+  --blue-light: #edf4ff;
+  --pending: #4f46e5;
+  --pending-light: #eef2ff;
+  --border: rgba(16,32,28,0.12);
+  --border2: rgba(16,32,28,0.07);
+  --shadow: 0 10px 30px rgba(16,32,28,0.07);
+  --shadow-lg: 0 18px 55px rgba(16,32,28,0.14);
+  --r: 8px;
+  --r-sm: 6px;
+  --mono: 'DM Mono', monospace;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background:
+    linear-gradient(180deg, #fbfcf8 0%, var(--paper) 28%, #f2f6f0 100%);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* ─── TYPOGRAPHY ───────────────────────────────────────── */
+h1,h2,h3,h4 { font-family: 'Syne', sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 800; letter-spacing: -0.03em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; letter-spacing: -0.02em; }
+h3 { font-size: 1.25rem; font-weight: 700; }
+h4 { font-size: 1rem; font-weight: 600; }
+p { color: var(--ink2); }
+strong { color: var(--ink); font-weight: 500; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ─── LAYOUT ───────────────────────────────────────────── */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+.container-wide { max-width: 1500px; margin: 0 auto; padding: 0 2rem; }
+section { padding: 4rem 0; }
+section:nth-child(even) { background: var(--paper2); }
+
+/* ─── NAV ──────────────────────────────────────────────── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(251,252,248,0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 0;
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--ink); letter-spacing: -0.02em; }
+.nav-logo span { color: var(--accent); }
+.nav-links { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.nav-links a {
+  font-size: 0.8rem; font-weight: 500; color: var(--ink2);
+  padding: 0.3rem 0.7rem; border-radius: 100px;
+  transition: all 0.2s;
+}
+.nav-links a:hover { background: var(--paper3); color: var(--ink); text-decoration: none; }
+.nav-links a.active { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(15,118,110,0.18); }
+
+/* ─── HERO ─────────────────────────────────────────────── */
+.hero {
+  min-height: calc(100vh - 70px); display: flex; align-items: stretch;
+  background:
+    linear-gradient(135deg, #e7f6f1 0%, #f8faf6 48%, #fff6dc 100%);
+  position: relative; overflow: hidden;
+  padding: 3rem 0;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(120deg, rgba(15,118,110,0.12), transparent 42%),
+    linear-gradient(315deg, rgba(246,200,95,0.18), transparent 55%),
+    repeating-linear-gradient(90deg, rgba(16,32,28,0.035) 0 1px, transparent 1px 88px);
+}
+.hero .container,
+.hero .container-wide { display: flex; align-items: center; width: 100%; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(420px, 0.92fr); gap: 3rem; align-items: stretch; position: relative; z-index: 1; width: 100%; }
+.hero-grid > div:first-child { display: flex; flex-direction: column; justify-content: center; }
+.hero-label {
+  font-family: var(--mono); font-size: 0.75rem; color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase;
+  display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;
+}
+.hero-label::before { content: ''; width: 2rem; height: 1px; background: var(--accent); }
+.hero h1 { color: var(--ink); text-shadow: none; }
+.hero h1 em { color: #c47a16; font-style: normal; }
+.hero-sub { color: var(--ink2); margin-top: 1.5rem; font-size: 1.05rem; max-width: 480px; }
+.hero-cta-row { display: flex; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--accent); color: #fff; padding: 0.75rem 1.75rem;
+  border-radius: 100px; font-weight: 500; font-size: 0.9rem;
+  transition: all 0.2s; border: none; cursor: pointer;
+  box-shadow: 0 14px 28px rgba(15,118,110,0.28);
+}
+.btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); text-decoration: none; }
+.btn-ghost {
+  background: rgba(255,255,255,0.68); color: var(--ink2); padding: 0.75rem 1.75rem;
+  border-radius: 100px; font-weight: 500; font-size: 0.9rem;
+  border: 1px solid var(--border); cursor: pointer; transition: all 0.2s;
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; background: #fff; }
+.hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-content: center; }
+.hero-stat {
+  background: rgba(255,255,255,0.78); border: 1px solid rgba(16,32,28,0.1);
+  border-radius: var(--r); padding: 1.5rem;
+  box-shadow: 0 18px 45px rgba(16,32,28,0.08);
+  backdrop-filter: blur(8px);
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero-stat .stat-val { font-family: 'DM Sans', sans-serif; font-size: 2rem; font-weight: 800; color: var(--ink); letter-spacing: 0; }
+.hero-stat .stat-val.red { color: var(--red); }
+.hero-stat .stat-val.green { color: var(--green); }
+.hero-stat .stat-val.amber { color: var(--amber); }
+.hero-stat .stat-label { font-size: 0.8rem; color: var(--ink3); margin-top: 0.25rem; font-family: var(--mono); }
+
+/* ─── SECTION HEADERS ──────────────────────────────────── */
+.section-header { margin-bottom: 2rem; }
+.section-tag {
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--accent); background: rgba(15,118,110,0.1); padding: 0.25rem 0.75rem;
+  border-radius: 100px; display: inline-block; margin-bottom: 1rem;
+}
+.section-tag.green { color: var(--green); background: var(--green-light); }
+.section-tag.blue { color: var(--blue); background: var(--blue-light); }
+.section-tag.amber { color: var(--amber); background: var(--amber-light); }
+.section-tag.pending { color: var(--pending); background: var(--pending-light); }
+
+/* ─── PENDING BADGE ────────────────────────────────────── */
+.pending-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--pending-light); color: var(--pending);
+  border: 1px dashed rgba(79,70,229,0.34); border-radius: var(--r-sm);
+  padding: 0.2rem 0.6rem; font-size: 0.78rem; font-family: var(--mono);
+  font-style: italic;
+}
+.pending-badge::before { content: '⬡'; font-style: normal; }
+
+/* ─── DEBATE CALLOUT ───────────────────────────────────── */
+.debate-box {
+  background: rgba(15,118,110,0.07); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--r) var(--r) 0; padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.debate-box .debate-label {
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 0.4rem;
+}
+.debate-box p { font-size: 0.9rem; color: var(--ink2); margin: 0; }
+
+/* ─── CARDS ────────────────────────────────────────────── */
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 1.75rem;
+  box-shadow: var(--shadow);
+}
+.card-grid { display: grid; gap: 1.25rem; }
+.card-grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.bold-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+
+/* ─── BOLD STATEMENT CARDS ─────────────────────────────── */
+.bold-card {
+  border-radius: var(--r); overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.bold-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.bold-card-header { padding: 1rem 1.1rem; display: flex; align-items: flex-start; gap: 0.75rem; }
+.bold-card-header.danger { background: var(--red-light); }
+.bold-card-header.amber { background: var(--amber-light); }
+.bold-card-header.green { background: var(--green-light); }
+.bold-num {
+  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.35rem; line-height: 1;
+  opacity: 0.24; flex-shrink: 0; min-width: 1.55rem;
+}
+.bold-num.danger { color: var(--red); }
+.bold-num.amber { color: var(--amber); }
+.bold-num.green { color: var(--green); }
+.bold-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.92rem; line-height: 1.28; }
+.bold-title.danger { color: var(--red); }
+.bold-title.amber { color: var(--amber); }
+.bold-title.green { color: var(--green); }
+.bold-body { padding: 1rem 1.1rem; font-size: 0.82rem; color: var(--ink2); line-height: 1.55; }
+.expand-body { display: block; padding: 0 1.1rem 1rem; font-size: 0.78rem; color: var(--ink2); line-height: 1.55; }
+.expand-body.open { display: block; }
+.bold-card .debate-box { padding: 0.9rem 1rem; }
+.bold-card .debate-box p { font-size: 0.78rem; }
+
+/* ─── METRICS ROW ──────────────────────────────────────── */
+.metrics-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 2rem 0; }
+.metric-box {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+.metric-box .mv { font-family: 'DM Sans', sans-serif; font-size: 1.8rem; font-weight: 800; line-height: 1; letter-spacing: 0; }
+.metric-box .mv.red { color: var(--red); }
+.metric-box .mv.green { color: var(--green); }
+.metric-box .mv.amber { color: var(--amber); }
+.metric-box .ml { font-size: 0.72rem; color: var(--ink3); margin-top: 0.4rem; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* ─── INTERACTIVE CALCULATOR ───────────────────────────── */
+.calc-wrap { background: linear-gradient(135deg, #10201c, #163a33); border-radius: var(--r); padding: 2.5rem; color: var(--paper); box-shadow: var(--shadow-lg); }
+.calc-wrap h3 { color: #fbfcf8; font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; }
+.calc-sub { color: rgba(251,252,248,0.6); font-size: 0.875rem; margin-bottom: 2rem; }
+.slider-group { margin-bottom: 1.5rem; }
+.slider-label { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem; }
+.slider-label span:first-child { font-size: 0.85rem; color: rgba(251,252,248,0.78); }
+.slider-val { font-family: var(--mono); font-size: 0.9rem; font-weight: 500; color: #fbfcf8; }
+input[type=range] {
+  width: 100%; height: 4px; appearance: none; background: rgba(251,252,248,0.16);
+  border-radius: 2px; outline: none; cursor: pointer;
+}
+input[type=range]::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #2dd4bf;
+  border-radius: 50%; cursor: pointer; transition: transform 0.15s;
+}
+input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.2); }
+.calc-results { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-top: 2rem; }
+.calc-result-box { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--r-sm); padding: 1.25rem; text-align: center; }
+.calc-result-box .crv { font-family: 'DM Sans', sans-serif; font-size: 1.5rem; font-weight: 800; letter-spacing: 0; }
+.calc-result-box .crv.pos { color: #94f3b5; }
+.calc-result-box .crv.neg { color: #ffb4a8; }
+.calc-result-box .crv.neutral { color: #f6d77b; }
+.calc-result-box .crl { font-size: 0.7rem; font-family: var(--mono); color: rgba(251,252,248,0.48); margin-top: 0.3rem; text-transform: uppercase; }
+.verdict-banner { margin-top: 1.5rem; padding: 1rem 1.5rem; border-radius: var(--r-sm); font-size: 0.875rem; font-weight: 500; transition: all 0.3s; }
+.verdict-banner.loss { background: rgba(220,38,38,0.18); color: #ffb4a8; border: 1px solid rgba(220,38,38,0.28); }
+.verdict-banner.breakeven { background: rgba(183,121,31,0.2); color: #f6d77b; border: 1px solid rgba(183,121,31,0.28); }
+.verdict-banner.profit { background: rgba(22,128,60,0.2); color: #94f3b5; border: 1px solid rgba(22,128,60,0.28); }
+.calc-detail-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid rgba(251,252,248,0.08); font-size: 0.82rem; }
+.calc-detail-row:last-child { border-bottom: none; }
+.calc-detail-row span:first-child { color: rgba(251,252,248,0.58); }
+.calc-detail-row span:last-child { font-family: var(--mono); color: #fbfcf8; }
+.calc-detail-row.total span { color: #fbfcf8; font-weight: 500; }
+
+/* ─── SEGMENT TABS ──────────────────────────────────────── */
+.tab-nav { display: flex; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.tab-btn {
+  font-family: 'Syne', sans-serif; font-size: 0.85rem; font-weight: 600;
+  padding: 0.6rem 1.25rem; border-radius: 100px;
+  border: 1px solid var(--border); background: var(--surface); cursor: pointer;
+  color: var(--ink2); transition: all 0.2s;
+}
+.tab-btn:hover { border-color: var(--ink2); }
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 8px 20px rgba(15,118,110,0.18); }
+.tab-panel { display: none; animation: fadeIn 0.25s ease; }
+.tab-panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ─── ROADMAP ───────────────────────────────────────────── */
+.roadmap { display: flex; flex-direction: column; gap: 0; position: relative; }
+.roadmap::before {
+  content: ''; position: absolute; left: 2rem; top: 2rem; bottom: 2rem;
+  width: 2px; background: var(--border); z-index: 0;
+}
+.phase-item { display: flex; gap: 2rem; align-items: flex-start; padding: 0 0 2rem; position: relative; }
+.phase-dot {
+  width: 4rem; height: 4rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem;
+  flex-shrink: 0; z-index: 1; border: 3px solid var(--surface);
+  box-shadow: var(--shadow);
+}
+.phase-dot.urgent { background: var(--red); color: #fff; }
+.phase-dot.soon { background: var(--amber); color: #fff; }
+.phase-dot.medium { background: var(--blue); color: #fff; }
+.phase-dot.future { background: var(--green); color: #fff; }
+.phase-content { flex: 1; padding-top: 0.5rem; }
+.phase-time { font-family: var(--mono); font-size: 0.72rem; color: var(--ink3); margin-bottom: 0.4rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.phase-title { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.75rem; }
+.phase-items { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+.phase-items li { font-size: 0.875rem; color: var(--ink2); display: flex; align-items: flex-start; gap: 0.5rem; }
+.phase-items li::before { content: '→'; color: var(--accent); font-weight: 500; flex-shrink: 0; margin-top: 0.05rem; }
+.gate-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--amber-light); color: var(--amber);
+  border: 1px solid rgba(183,121,31,0.24); border-radius: var(--r-sm);
+  padding: 0.2rem 0.6rem; font-size: 0.75rem; font-family: var(--mono);
+  margin-top: 0.75rem;
+}
+
+/* ─── GUARDRAILS ────────────────────────────────────────── */
+.guardrail-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.guardrail-item {
+  display: flex; gap: 1.25rem; align-items: flex-start;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 1.25rem 1.5rem;
+  transition: transform 0.2s;
+}
+.guardrail-item:hover { transform: translateX(4px); }
+.guardrail-num {
+  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 2rem;
+  color: var(--accent); opacity: 0.3; line-height: 1; flex-shrink: 0; min-width: 2.5rem;
+}
+.guardrail-body h4 { margin-bottom: 0.35rem; }
+.guardrail-body p { font-size: 0.875rem; color: var(--ink2); margin: 0; }
+
+/* ─── TWO-COL LAYOUT ────────────────────────────────────── */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.two-col-3-2 { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; align-items: start; }
+@media (max-width: 768px) {
+  section { padding: 3rem 0; }
+  .two-col, .two-col-3-2, .hero-grid, .bold-grid, .audience-grid { grid-template-columns: 1fr; }
+  .calc-results { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero { min-height: auto; }
+}
+
+/* ─── AUDIENCE TABLE ────────────────────────────────────── */
+.audience-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.audience-card:hover { box-shadow: var(--shadow-lg); }
+.audience-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.audience-header { padding: 1rem 1.05rem; background: linear-gradient(135deg, #10201c, #0f766e); }
+.audience-header h4 { color: #fbfcf8; font-family: 'Syne', sans-serif; font-size: 0.86rem; line-height: 1.25; }
+.audience-header .audience-icon { font-size: 1.25rem; margin-bottom: 0.35rem; }
+.audience-body { padding: 1rem 1.05rem; }
+.audience-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 0.42rem 0; border-bottom: 1px solid var(--border2); font-size: 0.75rem; gap: 0.6rem; }
+.audience-row:last-child { border-bottom: none; }
+.audience-row .akey { color: var(--ink3); font-family: var(--mono); font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
+.audience-row .aval { color: var(--ink); text-align: right; }
+
+/* ─── COMPARE TABLE ─────────────────────────────────────── */
+.compare-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.compare-table th { font-family: 'Syne', sans-serif; font-size: 0.8rem; font-weight: 700; padding: 0.75rem 1rem; background: #10201c; color: #fbfcf8; text-align: left; }
+.compare-table td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border2); vertical-align: top; }
+.compare-table tr:last-child td { border-bottom: none; }
+.compare-table tr:nth-child(even) td { background: var(--paper2); }
+.compare-table .bad { color: var(--red); }
+.compare-table .good { color: var(--green); }
+.compare-table .warn { color: var(--amber); }
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+footer { background: #10201c; padding: 3rem 0; margin-top: 0; }
+footer p { color: rgba(251,252,248,0.48); font-size: 0.8rem; font-family: var(--mono); }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: gap; gap: 1rem; }
+
+/* ─── SCROLL REVEAL ──────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ─── STICKY SIDEBAR TOC ─────────────────────────────────── */
+.toc-sidebar {
+  position: sticky; top: 5rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 1.5rem;
+}
+.toc-sidebar h4 { font-family: 'Syne', sans-serif; font-size: 0.85rem; font-weight: 700; margin-bottom: 1rem; color: var(--ink3); text-transform: uppercase; letter-spacing: 0.08em; }
+.toc-link { display: block; font-size: 0.82rem; color: var(--ink2); padding: 0.35rem 0; border-left: 2px solid transparent; padding-left: 0.75rem; margin-left: -0.75rem; transition: all 0.15s; }
+.toc-link:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.toc-link.active { color: var(--accent); border-color: var(--accent); font-weight: 500; }
+
+/* ─── PROBLEM STATEMENT ─────────────────────────────────── */
+.problem-card {
+  border-radius: var(--r); overflow: hidden; border: 1px solid var(--border);
+  margin-bottom: 1rem; background: var(--surface);
+}
+.problem-q {
+  padding: 1.1rem 1.5rem; display: flex; justify-content: space-between; align-items: center;
+  cursor: pointer; transition: background 0.15s;
+}
+.problem-q:hover { background: var(--paper2); }
+.problem-q h4 { font-family: 'Syne', sans-serif; font-size: 0.95rem; margin: 0; }
+.problem-q .pq-icon { transition: transform 0.2s; color: var(--ink3); flex-shrink: 0; }
+.problem-q.open .pq-icon { transform: rotate(180deg); }
+.problem-a { display: none; padding: 1.25rem 1.5rem; border-top: 1px solid var(--border2); background: var(--paper2); font-size: 0.875rem; color: var(--ink2); line-height: 1.65; }
+.problem-a.open { display: block; }
+
+/* ─── MISC ───────────────────────────────────────────────── */
+.tag-pill {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.2rem 0.65rem; border-radius: 100px; font-size: 0.72rem; font-weight: 500; font-family: var(--mono);
+}
+.tag-pill.red { background: var(--red-light); color: var(--red); }
+.tag-pill.green { background: var(--green-light); color: var(--green); }
+.tag-pill.amber { background: var(--amber-light); color: var(--amber); }
+.divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ───────────────────────────────────────────────── -->
+<nav id="main-nav">
+  <div class="container nav-inner">
+    <div class="nav-logo">NOOR HOLDINGS<span> - REVIEW</span></div>
+    <div class="nav-links">
+      <a href="#snapshot">Snapshot</a>
+      <a href="#bold">Bold Statements</a>
+      <a href="#segments">Segments</a>
+      <a href="#audience">Audience</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#guardrails">Guardrails</a>
+      <a href="#roadmap">Roadmap</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ──────────────────────────────────────────────── -->
+<section class="hero" id="top">
+  <div class="container-wide">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-label">NOOR HOLDINGS - REVIEW</div>
+        <h1>NOOR HOLDINGS <em>review</em></h1>
+        <p class="hero-sub">An internal operating review for the team. Every number, every problem, every pending decision — laid out clearly so the next moves are based on evidence.</p>
+        <div class="hero-cta-row">
+          <a href="#snapshot" class="btn-primary">Start reading →</a>
+          <a href="#calculator" class="btn-ghost">Jump to calculator</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-val red">-$6,450</div>
+          <div class="stat-label">Monthly deficit</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-val red">~$140K</div>
+          <div class="stat-label">Capital consumed</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-val amber">18 mo</div>
+          <div class="stat-label">In operation</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-val green">300%</div>
+          <div class="stat-label">Car gross margin</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINANCIAL SNAPSHOT ────────────────────────────────── -->
+<section id="snapshot">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Section 01</div>
+      <h2>Financial snapshot</h2>
+      <p>Where money comes in, where it goes out, and what the gap looks like every single month.</p>
+    </div>
+
+    <div class="metrics-row reveal">
+      <div class="metric-box">
+        <div class="mv amber">+$600</div>
+        <div class="ml">Housing revenue</div>
+      </div>
+      <div class="metric-box">
+        <div class="mv green">+$450</div>
+        <div class="ml">Car net profit</div>
+      </div>
+      <div class="metric-box">
+        <div class="mv red">≈-$6,450</div>
+        <div class="ml">Net monthly burn</div>
+      </div>
+    </div>
+
+    <div class="two-col reveal">
+      <div>
+        <div class="card">
+          <h3 style="margin-bottom:1rem;">Monthly outflows</h3>
+          <div style="display:flex;flex-direction:column;gap:0.6rem;">
+            <div style="display:flex;justify-content:space-between;padding:0.6rem 0;border-bottom:1px solid var(--border2);font-size:0.875rem;">
+              <span style="color:var(--ink2);">Housing operating costs</span>
+              <span style="font-family:var(--mono);color:var(--red);">ongoing</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:0.6rem 0;border-bottom:1px solid var(--border2);font-size:0.875rem;">
+              <span style="color:var(--ink2);">Car operating costs</span>
+              <span style="font-family:var(--mono);color:var(--red);">-$150</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:0.6rem 0;border-bottom:1px solid var(--border2);font-size:0.875rem;">
+              <span style="color:var(--ink2);">Business running costs</span>
+              <span style="font-family:var(--mono);color:var(--amber);">ongoing</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:0.75rem 0;font-size:0.9rem;font-weight:500;">
+              <span>Net monthly position</span>
+              <span style="font-family:var(--mono);color:var(--red);">deeply negative</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h3 style="margin-bottom:1rem;">The hard truth</h3>
+          <p style="font-size:0.9rem;margin-bottom:1rem;">The business has been running for 18 months with ~<strong>$140,000 of capital deployed</strong> and no material revenue traction. Every month that passes without a revenue inflection point, that gap compounds.</p>
+          <p style="font-size:0.9rem;margin-bottom:1rem;">The car segment is the <strong>only profitable operation</strong> — 300% gross margin. Everything else is either breaking even at best or actively losing. The strategic question is how to scale what works and fix what doesn't before runway runs out.</p>
+          <div class="debate-box">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>What is the hard revenue deadline — by what date, at what monthly revenue, does the strategy need to change? Is that deadline written down anywhere?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BOLD STATEMENTS ───────────────────────────────────── -->
+<section id="bold" style="background:var(--paper2);">
+  <div class="container-wide">
+    <div class="section-header reveal">
+      <div class="section-tag">Section 02</div>
+      <h2>Bold statements</h2>
+      <p>Things that must be said openly. Not personal attacks — structural observations, shown in full for direct discussion.</p>
+    </div>
+
+    <div class="card-grid bold-grid">
+
+      <div class="bold-card reveal">
+        <div class="bold-card-header danger">
+          <div class="bold-num danger">01</div>
+          <div class="bold-title danger">The business has been operating without demand validation</div>
+        </div>
+        <div class="bold-body">Assets were purchased first, customers were searched for second. This is the wrong order.</div>
+        <div class="expand-body">Every purchase — the house, the Mustang — was made before a demonstrated, quantified demand signal existed. The Mustang is the clearest example: bought, then taken to racing venues hoping enthusiasts would rent it. Racing enthusiasts own better cars than a Mustang. The question "who specifically will pay for this, and why?" was never answered before the capital was committed.
+          <div class="debate-box" style="margin-top:1rem;">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>Counter-argument: some assets (like a house) require purchase before you can test the rental market. Is there a version of the housing purchase that was defensible even without prior demand validation?</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bold-card reveal">
+        <div class="bold-card-header amber">
+          <div class="bold-num amber">02</div>
+          <div class="bold-title amber">The housing location was chosen for the wrong reason</div>
+        </div>
+        <div class="bold-body">"It was cheapest" is not an investment thesis. Low-cost areas generate low rental demand.</div>
+        <div class="expand-body">Cheap property in low-demand areas generates low or zero rental yield. The 80%+ vacancy rate is the evidence. But before writing off the location: was the marketing ever executed professionally? Zillow alone is not a strategy. Professional managers list on 8–12 platforms, use professional photography ($150–250, reduces days-on-market by 30–50%), respond to inquiries within 2 hours, and conduct direct employer outreach. None of this has been attempted at full effort. The problem might be location, or it might be execution — we don't know yet because we haven't run the full experiment.
+          <div class="debate-box" style="margin-top:1rem;">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>What's the maximum occupancy that's realistically achievable at this property with a professional marketing effort? What's the break-even occupancy rate that makes holding it worthwhile?</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bold-card reveal">
+        <div class="bold-card-header amber">
+          <div class="bold-num amber">03</div>
+          <div class="bold-title amber">Turo is a passive bet, not a business</div>
+        </div>
+        <div class="bold-body">A Turo listing waits for demand. The real opportunity is building a demand pipeline of committed recurring customers.</div>
+        <div class="expand-body">The car business generates $450/month net on a 300% gross margin. That's exceptional. But Turo works when someone stumbles on your listing. Indianapolis has large populations of shift workers — hospital staff, warehouse and logistics employees — many without reliable cars. A WhatsApp or app-based local commute subscription serving their routes is a known-customer, known-route, known-schedule model. Lower risk, higher predictability, no platform fees. But it requires building the demand pipeline before scaling assets. The key question: can you sign up 15 committed riders in 30 days with zero ad spend?
+          <div class="debate-box" style="margin-top:1rem;">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>Is Turo's passivity actually a feature for a small team? Less operational overhead, no driver management, no schedule reliability risk. When does the complexity of a direct model become worthwhile?</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bold-card reveal">
+        <div class="bold-card-header green">
+          <div class="bold-num green">04</div>
+          <div class="bold-title green">The car business is the only thing working</div>
+        </div>
+        <div class="bold-body">300% gross margin. Real, positive cash flow. This deserves 80% of the team's focus, not proportional attention.</div>
+        <div class="expand-body">$600 revenue on $150 cost is an exceptional margin for any business. Most businesses operate at 30–60% gross margin. The failure so far has been splitting energy across housing, failed student services, and new experiments simultaneously instead of doubling down on what demonstrably works. The path to profitability runs through scaling the car operation — not through running three mediocre segments in parallel.
+          <div class="debate-box" style="margin-top:1rem;">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>Does focusing exclusively on cars mean abandoning the housing investment (a sunk cost that still has potential)? How do you manage both without diluting focus?</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── BUSINESS SEGMENTS ──────────────────────────────────── -->
+<section id="segments">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Section 03</div>
+      <h2>Business segments</h2>
+      <p>The three segments — what they are, what's broken, and what the right model looks like.</p>
+    </div>
+
+    <div class="tab-nav reveal">
+      <button class="tab-btn active" onclick="showTab('housing', this)">🏠 Housing</button>
+      <button class="tab-btn" onclick="showTab('cars', this)">🚗 Car Rental / Rides</button>
+      <button class="tab-btn" onclick="showTab('acculturis', this)">📚 Acculturis (closed)</button>
+    </div>
+
+    <!-- HOUSING TAB -->
+    <div id="tab-housing" class="tab-panel active">
+      <div class="two-col-3-2 reveal">
+        <div>
+          <h3 style="margin-bottom:1.5rem;">What the business model should be</h3>
+          <p style="margin-bottom:1.25rem;">Buy residential properties in high-demand rental areas of Indianapolis, fill rooms with stable long-term tenants, generate consistent monthly rental income.</p>
+
+          <div style="margin-bottom:2rem;">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem;">
+              <span class="tag-pill red">Current occupancy: ~1/5</span>
+              <span class="tag-pill amber">Location: unvalidated</span>
+              <span class="tag-pill red">Marketing: minimal</span>
+            </div>
+          </div>
+
+          <h4 style="margin-bottom:1rem;">Unasked questions — diagnose before solving</h4>
+          <div>
+            <div class="problem-card">
+              <div class="problem-q" onclick="toggleProblem(this)">
+                <h4>Was demand analyzed before buying the property?</h4>
+                <span class="pq-icon">▼</span>
+              </div>
+              <div class="problem-a">No zip-code-level demand analysis was done. The property was selected on price ("cheapest available"), not on rental yield potential, vacancy rates in the area, proximity to employers, or transit access. The right questions were: what is the days-on-market for rentals in this area? What is the vacancy rate vs. city average? What is rent/sqft near major employers vs. here?</div>
+            </div>
+            <div class="problem-card">
+              <div class="problem-q" onclick="toggleProblem(this)">
+                <h4>Is the marketing effort comparable to what professionals do?</h4>
+                <span class="pq-icon">▼</span>
+              </div>
+              <div class="problem-a">Listed on Zillow only. Professional property managers list on 8–12 platforms simultaneously (Zillow, Apartments.com, Facebook Marketplace — highest room rental traffic, Craigslist, HotPads, local Facebook rental groups). They use professional photography ($150–250 — reduces days-on-market by 30–50%). They respond to all inquiries within 2 hours, 7 days a week. They conduct direct employer outreach to HR departments of nearby hospitals and warehouses. None of this has been attempted.</div>
+            </div>
+            <div class="problem-card">
+              <div class="problem-q" onclick="toggleProblem(this)">
+                <h4>Who is the target tenant — specifically?</h4>
+                <span class="pq-icon">▼</span>
+              </div>
+              <div class="problem-a"><span class="pending-badge">we have to identify this</span><br><br>No tenant persona has been defined. "Anyone who wants to rent" is not a customer. A tenant profile should be: specific employment type, income range, proximity to workplace, lifestyle needs (furnished vs. unfurnished, pet-friendly, utilities included). Without this, the listing speaks to everyone and converts no one.</div>
+            </div>
+            <div class="problem-card">
+              <div class="problem-q" onclick="toggleProblem(this)">
+                <h4>Is the $600/room price correct for this market?</h4>
+                <span class="pq-icon">▼</span>
+              </div>
+              <div class="problem-a"><span class="pending-badge">we have to identify this</span><br><br>Not verified. A 30-minute Rentometer or Zillow comparable analysis has not been done. The $600 figure may be below market (signaling something is wrong), at market (but a low-demand area), or above market (pricing out the available demand pool). This is a free analysis that should have been done before listing.</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <div class="section-tag amber" style="margin-bottom:1rem;">Target tenants</div>
+            <p style="font-size:0.875rem;margin-bottom:1.25rem;">The highest-probability tenant profiles for affordable Indianapolis housing:</p>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Hospital shift workers</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">IU Health, Eskenazi, Community Health — need affordable housing near long shifts, stable income, prefer furnished rooms</div>
+              </div>
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Warehouse / logistics workers</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">Amazon, FedEx, UPS fulfillment centers around Indianapolis — predictable income, budget-conscious, need basic furnished room</div>
+              </div>
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Traveling workers / contractors</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">Short-to-medium term stays, willing to pay premium for furnished + utilities included, sourced through employer HR departments</div>
+              </div>
+              <div style="background:var(--pending-light);border-radius:var(--r-sm);padding:1rem;border:1px dashed rgba(79,70,229,0.34);">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;color:var(--pending);">⬡ Which profile fits our specific location?</div>
+                <div style="font-size:0.78rem;color:var(--pending);">We have to identify this — requires mapping nearest employers within 5 miles and checking transit routes</div>
+              </div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:1.25rem;">
+            <div class="section-tag green" style="margin-bottom:1rem;">Immediate actions</div>
+            <div style="display:flex;flex-direction:column;gap:0.6rem;">
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;padding:0.5rem 0;border-bottom:1px solid var(--border2);">
+                <span style="color:var(--accent);font-weight:700;flex-shrink:0;">1.</span>
+                <span>Hire leasing agent this week. 2 months rent fee is worth it — filling 2 rooms = +$1,200/mo, fee paid back in 7 weeks.</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;padding:0.5rem 0;border-bottom:1px solid var(--border2);">
+                <span style="color:var(--accent);font-weight:700;flex-shrink:0;">2.</span>
+                <span>Professional photography. $200 max. Do this before listing anywhere else.</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;padding:0.5rem 0;border-bottom:1px solid var(--border2);">
+                <span style="color:var(--accent);font-weight:700;flex-shrink:0;">3.</span>
+                <span>List on Facebook Marketplace, Craigslist, Apartments.com, HotPads within 48 hours.</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;padding:0.5rem 0;">
+                <span style="color:var(--accent);font-weight:700;flex-shrink:0;">4.</span>
+                <span>Contact HR at 5 nearest large employers offering employee housing. Template needed — <span class="pending-badge">we have to write this</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARS TAB -->
+    <div id="tab-cars" class="tab-panel">
+      <div class="two-col-3-2 reveal">
+        <div>
+          <h3 style="margin-bottom:1.5rem;">What the business model should be</h3>
+          <p style="margin-bottom:1rem;">Build a recurring, subscription-based local transportation service for essential workers in Indianapolis — people with predictable commute routes and no reliable personal vehicle. Validate demand before purchasing any additional cars.</p>
+
+          <div style="margin-bottom:1.5rem;">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="tag-pill green">300% gross margin</span>
+              <span class="tag-pill amber">Demand: unvalidated</span>
+              <span class="tag-pill red">Mustang: wrong asset</span>
+            </div>
+          </div>
+
+          <h4 style="margin-bottom:1rem;">Two models compared</h4>
+          <div class="card" style="margin-bottom:1.5rem;">
+            <table class="compare-table">
+              <thead><tr><th>Factor</th><th>Current (Turo)</th><th>Target (Direct/Subscription)</th></tr></thead>
+              <tbody>
+                <tr><td>Customer acquisition</td><td class="warn">Wait for Turo listing discovery</td><td class="good">Proactive outreach to specific workers</td></tr>
+                <tr><td>Revenue predictability</td><td class="bad">Low — varies trip by trip</td><td class="good">High — monthly subscriptions</td></tr>
+                <tr><td>Platform fee</td><td class="bad">Turo takes 35%</td><td class="good">Zero — direct relationship</td></tr>
+                <tr><td>Insurance required</td><td class="good">Turo covers during trip</td><td class="bad">Commercial livery — $3,500–7,000/yr</td></tr>
+                <tr><td>Operational complexity</td><td class="good">Low — no driver needed</td><td class="bad">High — driver schedule, reliability</td></tr>
+                <tr><td>Revenue ceiling per car</td><td class="bad">$800–1,500/mo</td><td class="good">$3,000–5,000/mo</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 style="margin-bottom:1rem;">The Mustang problem</h4>
+          <div class="debate-box">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>The Mustang was bought, then the team tried to find racing enthusiasts to rent it. Racing enthusiasts own better cars. The asset was purchased without answering: who specifically rents a Mustang in Indianapolis, where do they live, and what are they willing to pay? What should we do with the Mustang now?</p>
+          </div>
+
+          <div style="margin-top:1.5rem;">
+            <h4 style="margin-bottom:1rem;">Pending decisions</h4>
+            <div style="display:flex;flex-direction:column;gap:0.6rem;">
+              <div style="font-size:0.875rem;padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+                <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to identify this</span><br>
+                <strong style="color:var(--pending);">Exact target routes and employers</strong><br>
+                <span style="color:var(--pending);font-size:0.8rem;">Which specific shift-work employers are within 10 miles? What are the shift times? What is the daily commute pattern?</span>
+              </div>
+              <div style="font-size:0.875rem;padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+                <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to identify this</span><br>
+                <strong style="color:var(--pending);">Commercial insurance quote</strong><br>
+                <span style="color:var(--pending);font-size:0.8rem;">Must get real quote from Indiana commercial auto broker before finalizing any model. Range is $3,500–7,000/year.</span>
+              </div>
+              <div style="font-size:0.875rem;padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+                <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to identify this</span><br>
+                <strong style="color:var(--pending);">Subscription pricing model</strong><br>
+                <span style="color:var(--pending);font-size:0.8rem;">Weekly pass? Monthly commuter bundle? Per-ride with bulk discount? What price makes it compelling vs. Uber?</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:1.25rem;">
+            <div class="section-tag blue" style="margin-bottom:1rem;">Who are our riders?</div>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Hospital shift workers</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">IU Health Methodist, Eskenazi, Community — 12-hour shifts, predictable schedules, often without cars or with unreliable ones</div>
+              </div>
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Warehouse workers</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">Amazon, FedEx, UPS on West side — early morning / late night shifts when public transit is limited</div>
+              </div>
+              <div style="background:var(--paper2);border-radius:var(--r-sm);padding:1rem;">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;">Part-time / gig workers</div>
+                <div style="font-size:0.78rem;color:var(--ink3);">Multiple jobs, flexible schedule needs, cost-conscious — would benefit most from subscription bundling with shared routes</div>
+              </div>
+              <div style="background:var(--pending-light);border-radius:var(--r-sm);padding:1rem;border:1px dashed rgba(79,70,229,0.34);">
+                <div style="font-weight:500;font-size:0.875rem;margin-bottom:0.25rem;color:var(--pending);">⬡ Where exactly do they live?</div>
+                <div style="font-size:0.78rem;color:var(--pending);">We have to identify the specific neighborhoods — this determines car positioning, route efficiency, and whether bundling is feasible</div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="section-tag green" style="margin-bottom:1rem;">30-day validation test</div>
+            <p style="font-size:0.875rem;margin-bottom:1rem;">Before buying a single new asset, run this experiment:</p>
+            <div style="display:flex;flex-direction:column;gap:0.5rem;">
+              <div style="display:flex;gap:0.75rem;font-size:0.82rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+                <span style="color:var(--green);font-weight:700;flex-shrink:0;">Day 1–7</span>
+                <span>Create WhatsApp group + simple landing page. Post in 10 Indianapolis Facebook groups targeting essential workers.</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;font-size:0.82rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+                <span style="color:var(--green);font-weight:700;flex-shrink:0;">Day 8–21</span>
+                <span>Offer first 20 sign-ups a discounted trial week at $10/trip. Collect their routes, shift times, and frequency.</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;font-size:0.82rem;padding:0.4rem 0;">
+                <span style="color:var(--green);font-weight:700;flex-shrink:0;">Day 30</span>
+                <span><strong>Go/no-go gate:</strong> 15 committed riders with confirmed schedules = demand is real. Fewer = reconsider the model before any investment.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACCULTURIS TAB -->
+    <div id="tab-acculturis" class="tab-panel">
+      <div class="two-col reveal">
+        <div>
+          <div style="display:inline-flex;align-items:center;gap:0.5rem;background:var(--red-light);color:var(--red);padding:0.4rem 1rem;border-radius:100px;font-size:0.8rem;font-weight:500;margin-bottom:1.5rem;">
+            ✕ Closed — post-mortem only
+          </div>
+          <h3 style="margin-bottom:1.25rem;">Why it failed — root causes</h3>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <div class="card">
+              <h4 style="color:var(--red);margin-bottom:0.4rem;">Wrong audience</h4>
+              <p style="font-size:0.875rem;">IUPUI is primarily a commuter school. Students in Indianapolis downtown are not a dense, high-disposable-income cohort. The "student market" is fragmented and price-resistant.</p>
+            </div>
+            <div class="card">
+              <h4 style="color:var(--red);margin-bottom:0.4rem;">Product-market fit question never answered</h4>
+              <p style="font-size:0.875rem;">What specific painful problem did Acculturis solve that students couldn't solve for free? Khan Academy, Reddit, Discord, LinkedIn Learning, and ChatGPT are all free. The subscription needed a clear defensible value proposition — it didn't have one.</p>
+            </div>
+            <div class="card">
+              <h4 style="color:var(--red);margin-bottom:0.4rem;">NGO economics</h4>
+              <p style="font-size:0.875rem;">The service felt like something a non-profit provides with grant funding. When users feel a service "should be free," charging creates psychological friction that kills conversion before the product is evaluated.</p>
+            </div>
+            <div class="card">
+              <h4 style="color:var(--red);margin-bottom:0.4rem;">No unit economics review before spending</h4>
+              <p style="font-size:0.875rem;">Marketing dollars were spent before anyone calculated: what does it cost to acquire one paying customer? How much do they pay? If CAC > LTV, no amount of execution fixes the model.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card" style="background:linear-gradient(135deg,#10201c,#163a33);color:var(--paper);box-shadow:var(--shadow-lg);">
+            <h3 style="color:#fbfcf8;margin-bottom:1.25rem;">The 3-question test</h3>
+            <p style="color:rgba(251,252,248,0.68);font-size:0.875rem;margin-bottom:1.5rem;">Every new business idea must pass all three before a dollar is spent. Acculturis failed all three.</p>
+            <div style="display:flex;flex-direction:column;gap:1.25rem;">
+              <div>
+                <div style="font-family:var(--mono);font-size:0.7rem;color:var(--accent2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.4rem;">Question 01</div>
+                <div style="font-family:'Syne',sans-serif;font-weight:700;color:#fbfcf8;margin-bottom:0.3rem;">Who is the specific paying customer?</div>
+                <div style="font-size:0.82rem;color:rgba(251,252,248,0.58);">Not "anyone interested." One specific person: their job, income, daily routine, existing spending habits.</div>
+              </div>
+              <div>
+                <div style="font-family:var(--mono);font-size:0.7rem;color:var(--accent2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.4rem;">Question 02</div>
+                <div style="font-family:'Syne',sans-serif;font-weight:700;color:#fbfcf8;margin-bottom:0.3rem;">What exact pain are they paying to solve?</div>
+                <div style="font-size:0.82rem;color:rgba(251,252,248,0.58);">Specific enough that they'd describe it themselves using the same words. Not "they need help" — what keeps them up at night?</div>
+              </div>
+              <div>
+                <div style="font-family:var(--mono);font-size:0.7rem;color:var(--accent2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.4rem;">Question 03</div>
+                <div style="font-family:'Syne',sans-serif;font-weight:700;color:#fbfcf8;margin-bottom:0.3rem;">Why pay us over a free/cheap alternative?</div>
+                <div style="font-size:0.82rem;color:rgba(251,252,248,0.58);">Name the three best alternatives. Explain why a rational person still chooses us. If the answer isn't obvious, the business isn't ready.</div>
+              </div>
+            </div>
+          </div>
+          <div class="debate-box" style="margin-top:1.25rem;">
+            <div class="debate-label">🔥 Debate this</div>
+            <p>Is there any version of the international student services idea that could work — perhaps focused on visa navigation, housing placement for F1 students, or job placement for international graduates in Indianapolis specifically?</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TARGET AUDIENCE ───────────────────────────────────── -->
+<section id="audience" style="background:var(--paper2);">
+  <div class="container-wide">
+    <div class="section-header reveal">
+      <div class="section-tag blue">Section 04</div>
+      <h2>Target audience profiles</h2>
+      <p>The specific people we are trying to serve. Where they are, what they need, what they'll pay.</p>
+    </div>
+
+    <div class="card-grid audience-grid reveal">
+
+      <div class="audience-card">
+        <div class="audience-header">
+          <div class="audience-icon">🏥</div>
+          <h4>Hospital shift worker — rides</h4>
+        </div>
+        <div class="audience-body">
+          <div class="audience-row"><span class="akey">Employers</span><span class="aval">IU Health Methodist, Eskenazi Health, Community Health Network</span></div>
+          <div class="audience-row"><span class="akey">Location</span><span class="aval pending-badge" style="font-size:0.72rem;">we have to identify this</span></div>
+          <div class="audience-row"><span class="akey">Shift pattern</span><span class="aval">12-hour shifts, 3 days/week — 6am/6pm starts</span></div>
+          <div class="audience-row"><span class="akey">Why they need us</span><span class="aval">Unreliable car or no car. Uber surges at shift change. Public transit limited at 5am.</span></div>
+          <div class="audience-row"><span class="akey">Willingness to pay</span><span class="aval pending-badge" style="font-size:0.72rem;">we have to validate this</span></div>
+          <div class="audience-row"><span class="akey">How to reach them</span><span class="aval">Hospital employee Facebook groups, HR department bulletin boards, break room flyers</span></div>
+        </div>
+      </div>
+
+      <div class="audience-card">
+        <div class="audience-header">
+          <div class="audience-icon">📦</div>
+          <h4>Warehouse / logistics worker — rides</h4>
+        </div>
+        <div class="audience-body">
+          <div class="audience-row"><span class="akey">Employers</span><span class="aval">Amazon (Plainfield), FedEx Ground, UPS, Walmart Distribution</span></div>
+          <div class="audience-row"><span class="akey">Location</span><span class="aval pending-badge" style="font-size:0.72rem;">we have to map this</span></div>
+          <div class="audience-row"><span class="akey">Shift pattern</span><span class="aval">5am/2pm/10pm shifts, 5 days — very early starts when transit is unavailable</span></div>
+          <div class="audience-row"><span class="akey">Why they need us</span><span class="aval">Fulfillment centers are in suburban/industrial areas — poor transit access, bulk hiring creates ride-sharing opportunity</span></div>
+          <div class="audience-row"><span class="akey">Bundling potential</span><span class="aval">Very high — multiple workers from same neighborhood going to same facility</span></div>
+          <div class="audience-row"><span class="akey">How to reach them</span><span class="aval pending-badge" style="font-size:0.72rem;">we have to identify the channel</span></div>
+        </div>
+      </div>
+
+      <div class="audience-card">
+        <div class="audience-header">
+          <div class="audience-icon">🛏️</div>
+          <h4>Essential worker — rental housing</h4>
+        </div>
+        <div class="audience-body">
+          <div class="audience-row"><span class="akey">Profile</span><span class="aval">CNA, medical assistant, warehouse supervisor — stable employment, budget-conscious</span></div>
+          <div class="audience-row"><span class="akey">Income range</span><span class="aval">$28,000–$45,000/year</span></div>
+          <div class="audience-row"><span class="akey">Housing needs</span><span class="aval">Clean, furnished or semi-furnished, utilities ideally included, near bus or employer</span></div>
+          <div class="audience-row"><span class="akey">Budget</span><span class="aval">$550–$750/month all-in (room only)</span></div>
+          <div class="audience-row"><span class="akey">Location preference</span><span class="aval pending-badge" style="font-size:0.72rem;">depends on our property location — need to map</span></div>
+          <div class="audience-row"><span class="akey">How to reach them</span><span class="aval">Employer HR outreach, Facebook Marketplace, local essential worker groups</span></div>
+        </div>
+      </div>
+
+      <div class="audience-card">
+        <div class="audience-header">
+          <div class="audience-icon">✈️</div>
+          <h4>Relocating worker / contractor</h4>
+        </div>
+        <div class="audience-body">
+          <div class="audience-row"><span class="akey">Profile</span><span class="aval">Contract employee, traveling nurse, new hire relocating to Indianapolis for 3–12 months</span></div>
+          <div class="audience-row"><span class="akey">Income range</span><span class="aval">$45,000–$80,000/year — higher willingness to pay</span></div>
+          <div class="audience-row"><span class="akey">Housing needs</span><span class="aval">Furnished, WiFi, flexible lease term (month-to-month), move-in ready</span></div>
+          <div class="audience-row"><span class="akey">Budget</span><span class="aval">$800–$1,200/month — can command premium over standard room rate</span></div>
+          <div class="audience-row"><span class="akey">Best opportunity</span><span class="aval">Traveling nurses / locum doctors via healthcare staffing agencies</span></div>
+          <div class="audience-row"><span class="akey">How to reach them</span><span class="aval pending-badge" style="font-size:0.72rem;">staffing agency partnerships — we have to pursue this</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="debate-box reveal" style="margin-top:2rem;">
+      <div class="debate-label">🔥 Debate this</div>
+      <p>All four audience profiles are hypotheses right now, not confirmed. What's the fastest way to validate which one has the most demand and is the best fit for our current assets? Who do we talk to first, and what specifically do we ask them?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── INTERACTIVE CALCULATOR ─────────────────────────────── -->
+<section id="calculator">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Section 05</div>
+      <h2>Car business calculator</h2>
+      <p>Drag the sliders. Every number updates in real time. This is the P&amp;L for one car, per month.</p>
+    </div>
+
+    <div class="two-col reveal">
+      <div class="calc-wrap">
+        <h3>Unit economics — per car / per month</h3>
+        <p class="calc-sub">Adjust assumptions to model pessimistic, base, and optimistic scenarios.</p>
+
+        <div class="slider-group">
+          <div class="slider-label"><span>Driver hours per day</span><span class="slider-val" id="sv-hours">6 hrs</span></div>
+          <input type="range" id="sl-hours" min="3" max="12" value="6" step="0.5" oninput="updateCalc()">
+        </div>
+        <div class="slider-group">
+          <div class="slider-label"><span>Operating days per month</span><span class="slider-val" id="sv-days">26 days</span></div>
+          <input type="range" id="sl-days" min="20" max="30" value="26" step="1" oninput="updateCalc()">
+        </div>
+        <div class="slider-group">
+          <div class="slider-label"><span>Utilization (% of hours earning)</span><span class="slider-val" id="sv-util">60%</span></div>
+          <input type="range" id="sl-util" min="30" max="95" value="60" step="5" oninput="updateCalc()">
+        </div>
+        <div class="slider-group">
+          <div class="slider-label"><span>Average fare per trip</span><span class="slider-val" id="sv-fare">$14</span></div>
+          <input type="range" id="sl-fare" min="8" max="30" value="14" step="1" oninput="updateCalc()">
+        </div>
+        <div class="slider-group">
+          <div class="slider-label"><span>Trips per earning hour</span><span class="slider-val" id="sv-tph">1.5</span></div>
+          <input type="range" id="sl-tph" min="1" max="3" value="1.5" step="0.25" oninput="updateCalc()">
+        </div>
+
+        <div style="border-top:1px solid rgba(251,252,248,0.12);padding-top:1.5rem;margin-top:0.5rem;">
+          <div style="font-family:var(--mono);font-size:0.7rem;color:rgba(251,252,248,0.46);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem;">Fixed costs (monthly)</div>
+          <div class="calc-detail-row"><span>Driver wages (7.25/hr)</span><span id="cd-driver">—</span></div>
+          <div class="calc-detail-row"><span>Fuel ($30/day)</span><span id="cd-fuel">—</span></div>
+          <div class="calc-detail-row"><span>Insurance (commercial, /12)</span><span>-$417</span></div>
+          <div class="calc-detail-row"><span>Maintenance (high-mileage, /12)</span><span>-$208</span></div>
+          <div class="calc-detail-row"><span>Car amortization ($5K / 24mo)</span><span>-$208</span></div>
+          <div class="calc-detail-row total"><span>Total cost</span><span id="cd-total">—</span></div>
+        </div>
+
+        <div id="verdict-banner" class="verdict-banner loss">Loading...</div>
+      </div>
+
+      <div>
+        <div class="calc-results" style="margin-bottom:1.5rem;">
+          <div class="calc-result-box">
+            <div class="crv neutral" id="cr-rev">—</div>
+            <div class="crl">Revenue</div>
+          </div>
+          <div class="calc-result-box">
+            <div class="crv neutral" id="cr-cost">—</div>
+            <div class="crl">Total cost</div>
+          </div>
+          <div class="calc-result-box">
+            <div class="crv" id="cr-net">—</div>
+            <div class="crl">Net profit</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h4 style="margin-bottom:1rem;">Breakeven analysis</h4>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;">
+            <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+              <span style="color:var(--ink2);">Revenue needed to break even</span>
+              <span style="font-family:var(--mono);font-weight:500;" id="be-rev">—</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+              <span style="color:var(--ink2);">Trips needed per month</span>
+              <span style="font-family:var(--mono);font-weight:500;" id="be-trips">—</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;">
+              <span style="color:var(--ink2);">Trips per day to break even</span>
+              <span style="font-family:var(--mono);font-weight:500;" id="be-daily">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h4 style="margin-bottom:0.5rem;">The bundling multiplier</h4>
+          <p style="font-size:0.82rem;color:var(--ink2);margin-bottom:1rem;">2 riders going the same direction = same driver cost, ~60% more revenue. This is the highest-impact lever.</p>
+          <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+            <span style="color:var(--ink2);">Single rider revenue/trip</span>
+            <span style="font-family:var(--mono);" id="b-single">—</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;border-bottom:1px solid var(--border2);">
+            <span style="color:var(--ink2);">2 bundled riders (80% each)</span>
+            <span style="font-family:var(--mono);color:var(--green);" id="b-double">—</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:0.875rem;padding:0.4rem 0;">
+            <span style="color:var(--ink2);">Revenue increase per trip</span>
+            <span style="font-family:var(--mono);color:var(--green);font-weight:500;" id="b-lift">—</span>
+          </div>
+        </div>
+
+        <div class="card" style="background:var(--amber-light);border-color:rgba(183,121,31,0.24);">
+          <div style="font-family:var(--mono);font-size:0.7rem;color:var(--amber);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.5rem;">⚠ Key insight</div>
+          <p style="font-size:0.875rem;color:var(--amber);margin:0;" id="key-insight">—</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── DECISION GUARDRAILS ───────────────────────────────── -->
+<section id="guardrails" style="background:var(--paper2);">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Section 06</div>
+      <h2>Decision guardrails</h2>
+      <p>Non-negotiable rules before any action is taken. These must become standing operating procedure. The absence of these is the structural root cause of the capital destruction over the past 18 months.</p>
+    </div>
+
+    <div class="guardrail-list reveal">
+      <div class="guardrail-item">
+        <div class="guardrail-num">1</div>
+        <div class="guardrail-body">
+          <h4>No asset purchase without a written demand proof document</h4>
+          <p>Before buying any property or vehicle: produce a one-page document showing (a) who the specific paying customer is, (b) evidence they exist in sufficient number, (c) comparable assets generating the expected return, (d) worst-case if demand is 50% of projection. No document = no purchase. No exceptions.</p>
+        </div>
+      </div>
+      <div class="guardrail-item">
+        <div class="guardrail-num">2</div>
+        <div class="guardrail-body">
+          <h4>Validated POC before capital deployment</h4>
+          <p>Every new idea must run a zero-cost or near-zero-cost proof of concept first. For rides: WhatsApp group before buying a car. For housing: occupancy research in the target area before purchase. The POC must show real demand signals — not internal optimism.</p>
+        </div>
+      </div>
+      <div class="guardrail-item">
+        <div class="guardrail-num">3</div>
+        <div class="guardrail-body">
+          <h4>Define the paying customer in one sentence before any marketing</h4>
+          <p>"Anyone who needs a ride" is not a customer. "A nursing assistant working 12-hour shifts at IU Health who commutes 20 minutes and can't afford a car" is a customer. Marketing built for one specific person converts. Marketing built for everyone converts no one.</p>
+        </div>
+      </div>
+      <div class="guardrail-item">
+        <div class="guardrail-num">4</div>
+        <div class="guardrail-body">
+          <h4>Competitive intelligence is conducted covertly</h4>
+          <p>Before entering any market, study what established competitors do — pricing, listing copy, platforms, response times — without alerting them. Create a dummy inquiry. Mystery-shop the market before entering it. Never announce intent before having a plan to capture share.</p>
+        </div>
+      </div>
+      <div class="guardrail-item">
+        <div class="guardrail-num">5</div>
+        <div class="guardrail-body">
+          <h4>Monthly P&amp;L review — no surprises, no exceptions</h4>
+          <p>Every month: total spend vs. total revenue, per segment. Any segment with negative ROI for 3 consecutive months and no improvement trajectory is restructured or exited. No emotional attachment to sunk costs. A bad asset held too long is a compounding drag on the entire business.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="debate-box reveal" style="margin-top:2.5rem;">
+      <div class="debate-label">🔥 Debate this</div>
+      <p>These guardrails only work if someone owns the process. Who reviews the demand proof document before a purchase is approved? How is that decision made as a team?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── ROADMAP ────────────────────────────────────────────── -->
+<section id="roadmap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag green">Section 07</div>
+      <h2>Phase-by-phase roadmap</h2>
+      <p>Ordered by urgency. Each phase has a go/no-go gate — no phase starts without the previous gate cleared.</p>
+    </div>
+
+    <div class="two-col-3-2 reveal">
+      <div class="roadmap">
+        <div class="phase-item">
+          <div class="phase-dot urgent">1</div>
+          <div class="phase-content">
+            <div class="phase-time">0–60 days · URGENT</div>
+            <div class="phase-title">Stop the bleeding</div>
+            <ul class="phase-items">
+              <li>Hire leasing agent for housing this week</li>
+              <li>Freeze all new capital expenditure</li>
+              <li>Get commercial insurance quote from Indiana broker (not personal auto agent)</li>
+              <li>Define what revenue success looks like by month 3 — write it down</li>
+            </ul>
+            <div class="gate-badge">⛔ Gate: No new spending until Phase 1 actions are complete</div>
+          </div>
+        </div>
+
+        <div class="phase-item">
+          <div class="phase-dot soon">2</div>
+          <div class="phase-content">
+            <div class="phase-time">30–90 days · HIGH PRIORITY</div>
+            <div class="phase-title">Validate car demand — without buying anything</div>
+            <ul class="phase-items">
+              <li>Create WhatsApp group + landing page for shift worker rides</li>
+              <li>Post in 10+ local Facebook groups targeting essential workers</li>
+              <li>Offer first 20 sign-ups a discounted trial at $10/trip</li>
+              <li>Execute full professional marketing on housing: all platforms, professional photos, employer outreach</li>
+            </ul>
+            <div class="gate-badge">⛔ Gate: 15 committed riders in 30 days. No new car purchase without this.</div>
+          </div>
+        </div>
+
+        <div class="phase-item">
+          <div class="phase-dot soon">3</div>
+          <div class="phase-content">
+            <div class="phase-time">60–150 days · MEDIUM PRIORITY</div>
+            <div class="phase-title">Build the ride ecosystem</div>
+            <ul class="phase-items">
+              <li>Only if Phase 2 validates: launch subscription pricing model</li>
+              <li>Lock in 10–20 recurring customers per car on weekly/monthly passes</li>
+              <li>Target $1,500–2,500 subscription base per car before adding on-demand rides</li>
+              <li>Add second car only when first is consistently at 80%+ utilization</li>
+            </ul>
+            <div class="gate-badge">⛔ Gate: First car at 80% utilization for 4 consecutive weeks before buying Car 2</div>
+          </div>
+        </div>
+
+        <div class="phase-item">
+          <div class="phase-dot medium">4</div>
+          <div class="phase-content">
+            <div class="phase-time">90–180 days · RESOLVE OR EXIT</div>
+            <div class="phase-title">Fix housing or make the exit decision</div>
+            <ul class="phase-items">
+              <li>Leasing agent should fill 2–3 rooms within 60 days of full effort</li>
+              <li>If still above 50% vacancy after 90 days of professional marketing: honest location assessment</li>
+              <li>Decision: hold and reposition, sell and reinvest in higher-demand area, or convert to another use</li>
+            </ul>
+            <div class="gate-badge">⛔ Gate: &lt;50% vacancy OR a clear exit decision — no more drift</div>
+          </div>
+        </div>
+
+        <div class="phase-item">
+          <div class="phase-dot future">5</div>
+          <div class="phase-content">
+            <div class="phase-time">6–18 months · BUILD</div>
+            <div class="phase-title">Systematize, scale, pay the owner</div>
+            <ul class="phase-items">
+              <li>Car revenue exceeds $5,000/month — expand fleet to 3–4 on confirmed demand only</li>
+              <li>Research second property using demand-mapping framework (not price filter)</li>
+              <li>Build simple app to automate ride bookings and subscriptions</li>
+              <li>Any new idea must pass the 3-question test before a dollar is spent</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:1.25rem;position:sticky;top:5rem;">
+          <h4 style="margin-bottom:1rem;">Open questions — pending answers</h4>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <div style="padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+              <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to decide this</span><br>
+              <span style="font-size:0.82rem;color:var(--pending);">What is the hard revenue deadline? By what date, at what monthly revenue, does the business model change?</span>
+            </div>
+            <div style="padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+              <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to identify this</span><br>
+              <span style="font-size:0.82rem;color:var(--pending);">Nearest major shift-work employers: names, addresses, shift times — the foundation of the rides demand model.</span>
+            </div>
+            <div style="padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+              <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to verify this</span><br>
+              <span style="font-size:0.82rem;color:var(--pending);">Commercial insurance quote from Indiana broker — actual number needed before any P&L is finalized.</span>
+            </div>
+            <div style="padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+              <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to decide this</span><br>
+              <span style="font-size:0.82rem;color:var(--pending);">What happens to the Mustang? Sell it? Repurpose it? Keep listing on Turo at current rates?</span>
+            </div>
+            <div style="padding:0.75rem;background:var(--pending-light);border-radius:var(--r-sm);border:1px dashed rgba(79,70,229,0.34);">
+              <span class="pending-badge" style="margin-bottom:0.4rem;display:inline-flex;">we have to build this</span><br>
+              <span style="font-size:0.82rem;color:var(--pending);">Employer outreach template for housing — script for approaching HR departments of large nearby employers.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────── -->
+<footer>
+  <div class="container footer-inner">
+    <p>NOOR HOLDINGS - REVIEW · Internal use only · Questions belong in the open, not in silence.</p>
+    <p>Last updated: 2025 · Version 1.0</p>
+  </div>
+</footer>
+
+<script>
+// ── CALCULATOR ────────────────────────────────────────────
+function fmt(n) { return (n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString(); }
+
+function updateCalc() {
+  const hours = parseFloat(document.getElementById('sl-hours').value);
+  const days = parseInt(document.getElementById('sl-days').value);
+  const util = parseInt(document.getElementById('sl-util').value)/100;
+  const fare = parseFloat(document.getElementById('sl-fare').value);
+  const tph = parseFloat(document.getElementById('sl-tph').value);
+
+  document.getElementById('sv-hours').textContent = hours+' hrs';
+  document.getElementById('sv-days').textContent = days+' days';
+  document.getElementById('sv-util').textContent = Math.round(util*100)+'%';
+  document.getElementById('sv-fare').textContent = '$'+fare;
+  document.getElementById('sv-tph').textContent = tph;
+
+  const driverCost = 7.25*hours*days;
+  const fuelCost = 30*days;
+  const fixed = 417+208+208;
+  const totalCost = driverCost+fuelCost+fixed;
+
+  const earnHrs = hours*days*util;
+  const trips = earnHrs*tph;
+  const revenue = trips*fare;
+  const net = revenue-totalCost;
+
+  document.getElementById('cd-driver').textContent = fmt(-driverCost);
+  document.getElementById('cd-fuel').textContent = fmt(-fuelCost);
+  document.getElementById('cd-total').textContent = fmt(-totalCost);
+
+  document.getElementById('cr-rev').textContent = fmt(revenue);
+  document.getElementById('cr-cost').textContent = fmt(-totalCost);
+  const netEl = document.getElementById('cr-net');
+  netEl.textContent = fmt(net);
+  netEl.className = 'crv '+(net>200?'pos':net<-200?'neg':'neutral');
+
+  document.getElementById('be-rev').textContent = fmt(totalCost);
+  const beTrips = totalCost/fare;
+  document.getElementById('be-trips').textContent = Math.ceil(beTrips)+' trips';
+  document.getElementById('be-daily').textContent = (Math.ceil(beTrips*10/days)/10)+' trips/day';
+
+  document.getElementById('b-single').textContent = '$'+fare+'/trip';
+  document.getElementById('b-double').textContent = '$'+Math.round(fare*2*0.8)+'/trip';
+  document.getElementById('b-lift').textContent = '+'+Math.round((fare*2*0.8/fare-1)*100)+'% per trip';
+
+  const vb = document.getElementById('verdict-banner');
+  if(net>500){
+    vb.className='verdict-banner profit';
+    vb.textContent='✓ Profitable at these settings. Net '+fmt(net)+'/month. Validate demand before committing to this schedule.';
+  } else if(net>-300){
+    vb.className='verdict-banner breakeven';
+    vb.textContent='⚠ Near breakeven ('+fmt(net)+'). Small utilization or fare improvements tip this profitable.';
+  } else {
+    vb.className='verdict-banner loss';
+    vb.textContent='✗ Losing '+fmt(Math.abs(net))+'/month. Biggest lever: increase utilization. More hours without more demand just adds driver cost.';
+  }
+
+  const ki = document.getElementById('key-insight');
+  if(util<0.5){
+    ki.textContent='At low utilization, you\'re paying the driver to sit. Concentrate operations in 2–3 peak windows only (shift start/end times). Cut total hours, focus them at peak demand.';
+  } else if(fare<12){
+    ki.textContent='Sub-$12 fares make the math very hard. A reliable scheduled service should command $14–18. If customers won\'t pay that, they\'re the wrong customers or you\'re in the wrong channel.';
+  } else if(net>300){
+    ki.textContent='These settings are profitable. The question is: can you actually achieve '+Math.round(util*100)+'% utilization without ad spend? That\'s the 30-day validation test.';
+  } else {
+    ki.textContent='Bundling is your biggest lever. 2 riders going the same direction costs nothing extra but increases revenue per trip by 60%. Focus on hospital shift changes — multiple workers, same time, same destination.';
+  }
+}
+
+// ── TABS ──────────────────────────────────────────────────
+function showTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ── ACCORDION ─────────────────────────────────────────────
+function toggleProblem(el) {
+  const ans = el.nextElementSibling;
+  el.classList.toggle('open');
+  ans.classList.toggle('open');
+}
+
+// ── SCROLL REVEAL ─────────────────────────────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }});
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ── ACTIVE NAV ────────────────────────────────────────────
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const navObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      navLinks.forEach(a => a.classList.remove('active'));
+      const link = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if(link) link.classList.add('active');
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(s => navObserver.observe(s));
+
+// ── INIT ──────────────────────────────────────────────────
+updateCalc();
+</script>
+</body>
+</html>
